@@ -1,0 +1,20 @@
+name: Deploy to Test
+
+on:
+  push:
+    branches:
+      - Test
+
+jobs:
+  deploy-test:
+    name: deploy-test
+    runs-on: ubuntu-latest
+    environment:
+      name: test
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Test deployment placeholder
+        run: echo "Test deployment would run here"
