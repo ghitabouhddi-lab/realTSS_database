@@ -89,6 +89,10 @@ Install before starting:
 * Git
 * VS Code (recommended)
 
+## Pre-commit Hooks
+
+This project uses pre-commit hooks for Python code quality.
+
 ---
 
 # 🧪 Backend Setup (FastAPI)
@@ -111,7 +115,21 @@ source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
+### Install Git hooks
+From the repository root:
 
+```bash
+pre-commit install
+```
+
+### Run checks manually
+```bash
+pre-commit run --all-files
+```
+
+### What runs automatically
+- Black
+- Flake8
 ---
 
 ## 🔹 Activate environment (every session)

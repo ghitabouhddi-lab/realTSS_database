@@ -1,3 +1,3 @@
-import fastapi 
+import fastapi
 
 api_router = fastapi.APIRouter()
