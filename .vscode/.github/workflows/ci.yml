@@ -28,7 +28,11 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
+
+      - name: Enforce Python 3.11
+        run: |
+          python -c "import sys; assert sys.version_info[:2] == (3, 11), sys.version"
 
       - name: Cache pip
         uses: actions/cache@v4
@@ -46,8 +50,8 @@ jobs:
 
       - name: Lint
         run: |
-          flake8 . || true
+          flake8 . 
 
       - name: Run tests
         run: |
-          pytest || true
+          pytest 
