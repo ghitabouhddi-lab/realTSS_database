@@ -1,0 +1,23 @@
+{
+    "python.defaultInterpreterPath": "backend/.venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "editor.formatOnSave": true,
+    "python.formatting.provider": "black",
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "MySQL-CONNECT",
+            "username": "root",
+            "connectionTimeout": 30,
+            "database": "realTSS_SchemaV11"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+name: Enforce PR source for Test
+
+on:
+  pull_request:
+    branches:
+      - Test
+
+jobs:
+  enforce-test-source:
+    name: enforce-test-source
+    runs-on: ubuntu-latest
+    steps:
+      - name: Allow only Develop -> Test
+        run: |
+          echo "Base branch: ${{ github.base_ref }}"
+          echo "Head branch: ${{ github.head_ref }}"
+
+          if [ "${{ github.head_ref }}" != "Develop" ]; then
+            echo "Only PRs from Develop can be merged into Test."
+            exit 1
+          fi
+
+          echo "Valid source branch."

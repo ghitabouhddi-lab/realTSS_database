@@ -1,0 +1,23 @@
+name: Enforce PR source for main
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  enforce-main-source:
+    name: enforce-main-source
+    runs-on: ubuntu-latest
+    steps:
+      - name: Allow only Test -> main
+        run: |
+          echo "Base branch: ${{ github.base_ref }}"
+          echo "Head branch: ${{ github.head_ref }}"
+
+          if [ "${{ github.head_ref }}" != "Test" ]; then
+            echo "❌ Only PRs from Test can be merged into main."
+            exit 1
+          fi
+
+          echo "✅ Valid PR source"

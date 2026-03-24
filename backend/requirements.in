@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+python-dotenv
+pydantic
+pytest
+httpx
+black
+pre-commit
