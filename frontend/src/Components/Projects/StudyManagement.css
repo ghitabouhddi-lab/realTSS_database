@@ -1,0 +1,19 @@
+/* File: src/Components/Projects/StudyManagement.css */
+.study-management {
+  padding: 16px;
+}
+
+.study-management .page-header {
+  margin-bottom: 16px;
+}
+
+.study-management .card {
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.study-management .study-actions button {
+  margin-right: 8px;
+}
